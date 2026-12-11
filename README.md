@@ -14,6 +14,7 @@ ESP32D
  ├── GPIO 26 ── [ 330 Ω ] ── Red LED (+)  ── (-) ────── GND
  └── GPIO 25 ── [ 220 Ω ] ── Blue LED (+) ── (-) ────── GND
 
+```text
 | Test Condition | Button Physical State | `GPIO 27` Reading | Red LED (`GPIO 26`) | Blue LED (`GPIO 25`) | Notes |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **Initial / Reset** | Released | `HIGH` | `ON` (`HIGH`) | `OFF` (`LOW`) | Boots into expected default state after pressing `EN` |
