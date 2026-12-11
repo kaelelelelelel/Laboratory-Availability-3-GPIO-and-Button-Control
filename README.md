@@ -1,5 +1,6 @@
 # Laboratory Activity 3: GPIO and Button Control
 
+[Circuit Setup](labelled.jpg)
 ## Circuit Connections & Wiring
 
 * **Microcontroller:** ESP32D (compiled and flashed via ArduinoDroid using the `ESP32 Dev Module` board profile)
