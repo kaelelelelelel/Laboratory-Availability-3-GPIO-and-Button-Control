@@ -2,7 +2,7 @@
 
 ## Circuit Connections & Wiring
 
-![Labeled Circuit Setup](circuit.jpg)
+![Labeled Circuit Setup]
 
 * **Microcontroller:** ESP32D (compiled and flashed via ArduinoDroid using the `ESP32 Dev Module` board profile)
 * **Pushbutton (`GPIO 27`):** Wired between `GPIO 27` (`INPUT_PULLUP`) and the shared `GND` rail across opposite legs.
